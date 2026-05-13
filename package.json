@@ -1,0 +1,9 @@
+{
+  "name": "eduservice-core",
+  "version": "1.0.0",
+  "description": "Education core service system",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python service_entry.py runserver"
+  }
+}
